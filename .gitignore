@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# Virtual environments
+venv/
+.venv/
+# Secrets - never commit these
+.env
+*.key
+.streamlit/secrets.toml
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+# Generated output
+*.log
